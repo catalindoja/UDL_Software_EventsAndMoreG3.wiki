@@ -1,4 +1,4 @@
-# Sprint Retrospective Title (YY-MM-YYYY)
+# Sprint Retrospective Title (03-03-2022)
 
 | Assistant  | Role  |  
 |---|---|
