@@ -1,4 +1,4 @@
-# :smirk: __Events And More Project Wiki__ :smirk:
+# :pray: __Events And More Project Wiki__ :pray:
 ---
 ## Sprint Planning
 * [Sprint Plan 03-03-22](https://github.com/catalindoja/UDL_Software_EventsAndMoreG3/wiki/Sprint-Planning-03-03-2022)
