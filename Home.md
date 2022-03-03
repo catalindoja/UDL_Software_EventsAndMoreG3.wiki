@@ -1,4 +1,4 @@
-# Home
+# Events And More Project Wiki
 
 ## Sprint Planning
 
