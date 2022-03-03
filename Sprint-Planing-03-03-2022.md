@@ -1,4 +1,4 @@
-# Sprint Planing Title (YY-MM-YYYY)
+# Sprint Planing 1st iteration (03-03-2022)
 
 | Assistant  | Role  |  
 |---|---|
