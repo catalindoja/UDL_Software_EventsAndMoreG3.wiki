@@ -13,6 +13,7 @@
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
 | _P1_ | Database design | _Team_ | _The team needs to define the database before the coding stage_|
+| _P1_ | Database design | _Team_ | _The team needs to define the database before the coding stage_|
 
 
 ## Actions
