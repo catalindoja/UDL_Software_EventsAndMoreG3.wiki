@@ -1,21 +1,24 @@
-# Daily Meeting: 03-03-2022
+# Daily Meeting: 24-03-2022
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+
+| Victor | Developer |   
+| Sara |  Developer |  
+| Diego |  Developer |  
+| Robert |  Developer |  
+| Catalin |  Scrum Master |  
 
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-| _P1_ | _Login Task_ | _Assistant1_ | _There is imposible to retrieve data from the backend_|
+| _P1_ | Database design | _Scrum master_ | _The team needs to define the database before the coding stage_|
 
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| D | Revise backend login api service | _Assistant2_ | 10-10-2018|
+| D | Do the DB design | _Assistant2_ | 24-03-2022|
 
 T: Task
 D: Decision
