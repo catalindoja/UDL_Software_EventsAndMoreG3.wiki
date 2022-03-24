@@ -12,13 +12,13 @@
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-| _P1_ | Database design | _Scrum master_ | _The team needs to define the database before the coding stage_|
+| _P1_ | Database design | _Team_ | _The team needs to define the database before the coding stage_|
 
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| D | Do the DB design | _Assistant2_ | 24-03-2022|
+| D | Do the DB design | _Team_ | 24-03-2022|
 
 T: Task
 D: Decision
