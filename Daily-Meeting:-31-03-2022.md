@@ -12,4 +12,6 @@
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-| _P1_ | Coding | _Team_ | _The team needs to code the login and register for now_|
+| _P1_ | Coding | _Catalin_ | _Catalin needs to code the register_|
+| _P2_ | Coding | _Sara_ | _Sara needs to code the login_|
+| _P3_ | Coding | _Victor_ | _Victor has to code the clients page_|
