@@ -14,4 +14,4 @@
 |---|---|---|---|
 | _P1_ | Coding | _Catalin_ | _Catalin needs to code the register and login with the new tips from the teacher_|
 | _P2_ | Coding | _Sara_ | _Sara needs to code the register and login with the new tips from the teacher_|
-| _P2_ | Coding | _Victor_ | _Victor will change the main page links after the register and login is done_|
+| _P3_ | Coding | _Victor_ | _Victor will change the main page links after the register and login is done_|
