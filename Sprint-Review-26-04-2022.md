@@ -8,14 +8,14 @@
 | User register  | Create the logic of the register and make it functional  |   Yes |
 | User login |  Create the logic of the login and make it functional |  Yes |
 | View functionalities of the system |  Users should be able to see the links to access system functionalities |  Yes |
-| Model creation for petitions client |  Creation of models for stand petitions, client side |  Yes |
-| Model creation for petitions gestor  |  Creation of models for stand petitions, gestor side |  Yes |
-| View free |  Task Description |  [Yes/No] |
-| View free |  Task Description |  [Yes/No] |
-| View free |  Task Description |  [Yes/No] |
-| View free |  Task Description |  [Yes/No] |
-| View free |  Task Description |  [Yes/No] |
-| View free |  Task Description |  [Yes/No] |
+| Model creation for stand requests client |  Creation of models for stand request, client side |  Yes |
+| Model creation for stand requests gestor  |  Creation of models for stand request, gestor side |  Yes |
+| Stand requests client |  Logic for the stand request, client side |  Yes |
+| Stand requests gestor | Logic for the stand request, gestor side  |  Yes |
+| Incidences creation client |  Logic and models behind the creation of incidences for the clients |  Yes |
+| Incidences information client |  Logic behind the information of incidences for the clients |  Yes |
+| Incidences solution gestor |  Logic and models behind the gestor incidences handling |  [Yes |
+| View free |  Task Description |  No |
 
 ## Burn-down Graph
 
