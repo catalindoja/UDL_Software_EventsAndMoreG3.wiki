@@ -1,11 +1,20 @@
-# Sprint Review Title (03-03-2022)
+# Sprint Review Title (26-04-2022)
 
 ## Work Scheduled/Performed
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
+| A way to login and register  | Users need a button or something of the sorts to be able to access the register/login  |  Yes  |
 | User register  | Task Description  |   [Yes/No] |
 | User login |  Task Description |  [Yes/No] |
+| View free stands |  View free stands as a client |  [Yes/No] |
+| View free |  Task Description |  [Yes/No] |
+| View free |  Task Description |  [Yes/No] |
+| View free |  Task Description |  [Yes/No] |
+| View free |  Task Description |  [Yes/No] |
+| View free |  Task Description |  [Yes/No] |
+| View free |  Task Description |  [Yes/No] |
+| View free |  Task Description |  [Yes/No] |
 | View free |  Task Description |  [Yes/No] |
 
 ## Burn-down Graph
