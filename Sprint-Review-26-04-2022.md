@@ -5,11 +5,11 @@
 | Action  | Brief Description  | Completed  
 |---|---|---|
 | A way to login and register  | Users need a button or something of the sorts to be able to access the register/login  |  Yes |
-| User register  | Task Description  |   [Yes/No] |
-| User login |  Task Description |  [Yes/No] |
-| View free stands |  View free stands as a client |  [Yes/No] |
-| View free |  Task Description |  [Yes/No] |
-| View free |  Task Description |  [Yes/No] |
+| User register  | Create the logic of the register and make it functional  |   Yes |
+| User login |  Create the logic of the login and make it functional |  Yes |
+| View functionalities of the system |  Users should be able to see the links to access system functionalities |  Yes |
+| Model creation for petitions client |  Creation of models for stand petitions, client side |  Yes |
+| Model creation for petitions gestor  |  Creation of models for stand petitions, gestor side |  Yes |
 | View free |  Task Description |  [Yes/No] |
 | View free |  Task Description |  [Yes/No] |
 | View free |  Task Description |  [Yes/No] |
