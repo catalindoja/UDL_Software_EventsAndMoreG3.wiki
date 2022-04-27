@@ -14,8 +14,15 @@
 | Stand requests gestor | Logic for the stand request, gestor side  |  Yes |
 | Incidences creation client |  Logic and models behind the creation of incidences for the clients |  Yes |
 | Incidences information client |  Logic behind the information of incidences for the clients |  Yes |
-| Incidences solution gestor |  Logic and models behind the gestor incidences handling |  [Yes |
-| View free |  Task Description |  No |
+| Incidences solution gestor |  Logic and models behind the gestor incidences handling |  Yes |
+| Users stand distribution |  Users can see the stand distribution in each event |  Yes |
+| Gestor notification of request |  Gestor should receive a notification when the client makes a stand request |  No |
+| Gestor stand distribution |  Gestor can see the stand distribution in the event  |  No |
+| Gestor free stand assignation |  Gestor can select a free stand and asign it to a client |  No |
+| Gestor notification after stand is assigned |  The gestor should receive a notification after he assigns the stand to make sure it's assigned correctly |  No |
+| Client stand notification |  The client has to receive a notification when the stand is assigned correctly |  No |
+| Client identifies occupied stands |  The client can see the stands statuses to be able to make reservations |  No |
+| Gestor incidences status |  The gestor has to see the incidences statuses |  No |
 
 ## Burn-down Graph
 
