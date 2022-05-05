@@ -18,5 +18,6 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 | Team Member  | Overall Task Desription  |  
 |---|---|
+| Fixing sprint 1 issues  | We need to finish some re-touches to the first sprint product so it gives it a more professional feel  | 
 | Additional services  | We need to program the logic behind the aditional services department  |   
 | Event organizer |  We need to program the logic behind the Event Organizer functionalities |  
