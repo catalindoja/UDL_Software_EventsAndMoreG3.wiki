@@ -13,4 +13,4 @@
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
 | _P1_ | Organize | _Sara & Catalin_ | _Divide work among the members of the team_|
-| _P1_ | Code | _Catalin_ | _Merges and pushes to master_|
+| _P2_ | Code | _Catalin_ | _Merges and pushes to master_|
