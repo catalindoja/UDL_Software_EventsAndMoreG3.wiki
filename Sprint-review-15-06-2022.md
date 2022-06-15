@@ -1,4 +1,4 @@
-# Sprint Review Title (15-06-2022)
+# Sprint Review 15-06-2022
 
 ## Work Scheduled/Performed
 
