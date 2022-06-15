@@ -15,5 +15,5 @@
 | _P1_ | Coding | _Catalin_ | _Satisfaction survey_|
 | _P2_ | Coding | _Sara_ | _Bills and monthly balances_|
 | _P3_ | Coding | _Sara_ | _Bills and monthly balances_|
-| _P4_ | Coding | _Victor_ | _Front-end tasks._|
-| _P5_ | Coding | _Diego_ | _Entrances._|
+| _P4_ | Coding | _Victor_ | _Front-end tasks_|
+| _P5_ | Coding | _Diego_ | _Entrances_|
