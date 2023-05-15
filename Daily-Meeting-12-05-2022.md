@@ -2,7 +2,6 @@
 
 | Assistant  | Role  |  
 |---|---|
-
 | Victor | Developer |   
 | Catalin |  Developer |  
 | Diego |  Developer |  
